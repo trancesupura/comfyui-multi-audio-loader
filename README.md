@@ -184,6 +184,16 @@ pip install soundfile
 | `sample_rate` | `INT` | `44100` | `empty_slot_mode` が `silence` のときに生成する無音データのサンプルレート（Hz）。 |
 | `num_samples` | `INT` | `1024` | `empty_slot_mode` が `silence` のときに生成する無音データのサンプル数。 |
 
+ `empty_slot_mode`の  `none` と `silence`と動きの違いについて
+ 
+ `none`指定で後続ノードが入力音声ファイルが必須の時
+ （スロット3の音声ファイルの指定が無く、後続ノードでエラーが発生する。）
+ <img width="1257" height="752" alt="スクリーンショット 2026-12-23 021648" src="https://github.com/user-attachments/assets/2657c860-84dc-481b-a3de-3768c93c0cb7" />
+
+ `silence`指定で後続ノードが入力音声ファイルが必須の時
+ （スロット3の音声ファイルの指定が無いが、無音データが出力され後続ノードは無音データを受け取る。）
+ <img width="1250" height="752" alt="スクリーンショット 2026-12-23 021833" src="https://github.com/user-attachments/assets/488cef75-9476-4aab-ba3e-17616cefff07" />
+ 
 #### Inputs (Optional)
 
 | パラメータ名 | 型 | 説明 |
