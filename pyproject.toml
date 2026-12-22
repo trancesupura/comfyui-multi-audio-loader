@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-multi-audio-loader"
+description = "Load, trim, and preview up to 8 audio files in ComfyUI."
+version = "1.0.1"
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/trancesupura/comfyui-multi-audio-loader"
+
+[tool.comfy]
+PublisherId = "trance-supura"
+DisplayName = "Multi Audio Loader (8-Slot)"
+Icon = "https://raw.githubusercontent.com/trancesupura/comfyui-multi-audio-loader/main/icon.png?v=2"
